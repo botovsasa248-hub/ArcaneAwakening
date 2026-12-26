@@ -1,0 +1,11 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="arcaneawakening"
+version="1.0"
+displayName="Arcane Awakening"
+description='''
+A magical world of ancient rituals and abilities.
+'''
